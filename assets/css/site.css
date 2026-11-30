@@ -128,3 +128,5 @@ h2 { margin: 0; font: 700 clamp(2rem, 4.4vw, 3.2rem)/1.05 var(--display); letter
   * { transition: none !important; }
 }
 .contact { position: relative; }
+
+.tile img.art { filter: none; mix-blend-mode: normal; }
