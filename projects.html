@@ -1,230 +1,119 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Winter Portfolio</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Garrison Winter</title>
+<meta name="description" content="Full stack, analysis, forecasting, NLP, and clustering projects by Garrison Winter.">
+<link rel="icon" href="assets/Pictures/middlename.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body class="is-preload">
-    <div id="wrapper">
-        <div id="bg"></div>
-        <div id="overlay"></div>
-        <div id="main">
-            <!-- NavBar -->
-            <section id="navbar">
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="projects.html">Projects</a></li>
-                        <li><a href="about.html">About Me</a></li>
-                        <li><a href="mailto:garrisonwinter56@gmail.com">Contact</a></li>
-                    </ul>
-                </nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/Pictures/middlename.png" alt="" width="34" height="34">Garrison Winter</a>
+  <nav aria-label="Primary"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="projects.html" aria-current="page">Projects</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="mailto:garrisonwinter56@gmail.com">Contact</a></li>
+  </ul></nav>
+</div></header>
+<main id="main">
 
-                <!-- Filter Bar -->
-                <div id="filter-bar">
-                    <button class="filter-button" onclick="filterSelection('all', this)">Show All</button>
-                    <button class="filter-button" onclick="filterSelection('FullStack', this)">Full Stack</button>
-                    <button class="filter-button" onclick="filterSelection('Databases', this)">Databases</button>
-                    <button class="filter-button" onclick="filterSelection('Analysis', this)">Analysis</button>
-                    <button class="filter-button" onclick="filterSelection('Forecasting', this)">Forecasting</button>
-                    <button class="filter-button" onclick="filterSelection('NLP', this)">NLP</button>
-                    <button class="filter-button" onclick="filterSelection('Clustering', this)">Clustering</button>
-                </div>
-            </section>
-            <!-- Header -->
-            <header id="header">
-                <section id="projectcontents">
-                    <!-- Full Stack PRJ -->
-                    <div class="project-card" data-tag="FullStack Databases">
-                        <div class="project-top">
-                            <img src="/assets/Pictures/utilitydistribution.jpg" alt="Project Image" class="project-image">
-                            <div class="project-info">
-                                <h3 class="project-title">Utilities Distribution</h3>
-                                <details class="tag">
-                                    <li>Full Stack</li>
-                                    <li>Databases</li>
-                                </details>
-                            </div>
-                        </div>
-                        <div class="project-bottom">
-                            <p class="project-description">
-                                My team members Yadhap Dahal, Thomas Gracie, Sheldon Greiling, and I, embarked on a full stack development project during CS6400 in the Summer of 2023.
-                                The project focused on creating a comprehensive application for a utility distribution center, catering to diverse user groups handling various cases.
-                                The team developed a user-friendly front-end, robust middleware, and a reliable MySQL backend to manage and streamline the distribution process efficiently.
-                                This holistic approach aimed to enhance the operational capabilities of the utility center.
-                            </p>
-                            <a href="https://github.com/glax56/FullStackProject" class="github-link">GitHub Repo</a>
-                        </div>
-                    </div>
+<section class="hero" style="padding-bottom:1.5rem"><div class="wrap" style="display:block">
+  <p class="eyebrow">Projects</p>
+  <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Things I've built</h1>
+  <p class="lede" style="margin-bottom:0">Coursework, certifications, and personal builds. Filter by the kind of work you care about.</p>
+</div></section>
+<section class="wrap" style="padding-bottom:4rem">
+  <div class="filters" role="group" aria-label="Filter projects"><button class="chip" type="button" data-filter="all" aria-pressed="true">All</button><button class="chip" type="button" data-filter="fullstack" aria-pressed="false">Full Stack</button><button class="chip" type="button" data-filter="databases" aria-pressed="false">Databases</button><button class="chip" type="button" data-filter="analysis" aria-pressed="false">Analysis</button><button class="chip" type="button" data-filter="forecasting" aria-pressed="false">Forecasting</button><button class="chip" type="button" data-filter="nlp" aria-pressed="false">NLP</button><button class="chip" type="button" data-filter="clustering" aria-pressed="false">Clustering</button></div>
+  <div class="grid">
+<article class="card" data-tags="fullstack databases">
+  <img class="thumb" src="assets/Pictures/utilitydistribution.jpg" alt="Utilities Distribution application screen" loading="lazy">
+  <div class="card-body">
+    <h3>Utilities Distribution</h3>
+    <ul class="tags"><li class="">Full Stack</li><li class="">Databases</li></ul>
+    <p>A full stack application for a utility distribution center, built with Yadhap Dahal, Thomas Gracie, and Sheldon Greiling for CS6400 in Summer 2023. It combines a front end, middleware, and a MySQL backend to streamline how the center handles its cases.</p>
+    <div class="card-links"><a href="https://github.com/glax56/FullStackProject">GitHub repo</a></div>
+  </div>
+</article>
+<article class="card" data-tags="analysis nlp">
+  <img class="thumb" src="assets/Pictures/youtube.jpg" alt="YouTube trending video analysis visual" loading="lazy">
+  <div class="card-body">
+    <h3>YouTube Content</h3>
+    <ul class="tags"><li class="">Regression</li><li class="">Network Graph</li><li class="">NLP</li></ul>
+    <p>An analysis of YouTube trending videos in major English-speaking countries to understand what drives popularity. The team built three tools: a trendiness predictor, an LSTM title suggester, and a tag-network recommender for discoverability.</p>
+    <div class="card-links"><a href="https://github.com/glax56/YoutubeContentGenerator">GitHub repo</a><a href="assets/Pictures/team102report.pdf">Journal report</a><a href="assets/Pictures/team102poster.pdf">Poster</a></div>
+  </div>
+</article>
+<article class="card" data-tags="analysis clustering forecasting">
+  <img class="thumb thumb-contain" src="assets/Pictures/htraffic.jpeg" alt="Human trafficking analysis visual" loading="lazy">
+  <div class="card-body">
+    <h3>Human Trafficking</h3>
+    <ul class="tags"><li class="">Regression</li><li class="">Clustering</li><li class="">Forecasting</li></ul>
+    <p>A team project from MGT 6203 in Summer 2023, covering exploratory data analysis and modeling, including a clustering network. The repository holds the final code, report, and presentation slides.</p>
+    <div class="card-links"><a href="https://github.com/glax56/HumanTraffic">GitHub repo</a></div>
+  </div>
+</article>
+<article class="card" data-tags="analysis forecasting">
+  <div class="thumb-text" aria-hidden="true">Invesmger</div>
+  <div class="card-body">
+    <h3>Investment Portfolio Analysis</h3>
+    <ul class="tags"><li class="">Portfolio Allocation</li><li class="">Risk Analysis</li><li class="">Monte Carlo</li></ul>
+    <p>A Flask application that pulls stock data, builds portfolios, analyzes risk, and runs Monte Carlo simulations. Notebooks test each step, and there is a small test suite.</p>
+    <div class="card-links"><a href="https://github.com/glax56/Invesmger">GitHub repo</a></div>
+  </div>
+</article>
+<article class="card" data-tags="analysis">
+  <div class="thumb-text" aria-hidden="true">IBM Capstone</div>
+  <div class="card-body">
+    <h3>Data Science Capstone</h3>
+    <ul class="tags"><li class="">Exploratory Analysis</li><li class="">Web Scraping</li><li class="">Machine Learning</li></ul>
+    <p>My final project for the IBM Data Science Professional Certificate, covering exploratory data analysis, web scraping, machine learning, and building an application.</p>
+    <div class="card-links"><a href="https://github.com/glax56/Capstone_DataScience">GitHub repo</a></div>
+  </div>
+</article>
+<article class="card" data-tags="fullstack">
+  <div class="thumb-text" aria-hidden="true">Cubric</div>
+  <div class="card-body">
+    <h3>Cubric</h3>
+    <ul class="tags"><li class="">Application</li><li class="private">Privately held</li></ul>
+    <p>An application I'm building to turn scattered ideas, complex information, and disconnected projects into organized, actionable outcomes. The code is privately held, so there is no public repository.</p>
+    <div class="card-links"></div>
+  </div>
+</article>
 
-                    <!-- Youtube Project -->
-                    <div class="project-card" data-tag="Analysis NLP">
-                        <div class="project-top">
-                            <img src="/assets/Pictures/youtube.jpg" alt="Project Image" class="project-image">
-                            <div class="project-info">
-                                <h3 class="project-title">Youtube Content</h3>
-                                <details class="tag">
-                                    <li>Regression</li>
-                                    <li>Network Graph</li>
-                                    <li>NLP</li>
-                                </details>
-                            </div>
-                        </div>
-                        <div class="project-bottom">
-                            <p class="project-description">
-                            The project explores YouTube trending videos to understand factors affecting video popularity and cross-cultural preferences.
-                            By leveraging NLP and regression modeling our team was able to analyze video data from major English-speaking countries.
-                            This led us to develop 3 different tools aimed to enhance content creators' reach and adaptability to cultural variances in video engagement.
-                            The first tool was a predcition of trendiness based on likes, dislikes, and video categories.
-                            The second tool was a Suggestive Title Maker using LSTM models to generate engaging titles.
-                            The third tool was a Tagging Network Recommendation system for content discoverability across english speaking regions.
-                            </p>
-                            <a href="https://github.com/glax56/YoutubeContentGenerator" class="github-link">GitHub Repo</a>
-                            <a href="assets/Pictures/team102report.pdf" class="github-link">Journal Report</a>
-                            <a href="assets/Pictures/team102poster.pdf" class="github-link">Journal Poster</a>
-                        </div>
-                    </div>
-
-                    <!-- Human Trafficking Project -->
-                    <div class="project-card" data-tag="Analysis Clustering Forecasting">
-                        <div class="project-top">
-                            <img src="/assets/Pictures/htraffic.jpeg" alt="Project Image" class="project-image">
-                            <div class="project-info">
-                                <h3 class="project-title">Human Trafficking</h3>
-                                <details class="tag">
-                                    <li>Regression</li>
-                                    <li>Clustering</li>
-                                    <li>Forecasting</li>
-                                </details>
-                            </div>
-                        </div>
-                        <div class="project-bottom">
-                            <p class="project-description">
-                            A team project from MGT 6203 in the Summer of 2023. The work covers exploratory data analysis and modeling, including a clustering network.
-                            The repository holds the final code, the final report, and the presentation slides.
-                            </p>
-                            <a href="https://github.com/glax56/HumanTraffic" class="github-link">GitHub Repo</a>
-                        </div>
-                    </div>
-
-                    <!-- Investment Portfolio Analysis Project -->
-                    <div class="project-card" data-tag="Analysis Forecasting">
-                        <div class="project-top">
-                            <div class="project-info">
-                                <h3 class="project-title">Investment Portfolio Analysis</h3>
-                                <details class="tag">
-                                    <li>Portfolio Allocation</li>
-                                    <li>Risk Analysis</li>
-                                    <li>Monte Carlo Simulation</li>
-                                </details>
-                            </div>
-                        </div>
-                        <div class="project-bottom">
-                            <p class="project-description">
-                            A Flask application that pulls stock data, builds portfolios, analyzes risk, and runs Monte Carlo simulations.
-                            The repository also includes notebooks for testing each step and a small test suite.
-                            </p>
-                            <a href="https://github.com/glax56/Invesmger" class="github-link">GitHub Repo</a>
-                        </div>
-                    </div>
-
-                    <!-- Data Science Capstone Project -->
-                    <div class="project-card" data-tag="Analysis">
-                        <div class="project-top">
-                            <div class="project-info">
-                                <h3 class="project-title">Data Science Capstone</h3>
-                                <details class="tag">
-                                    <li>Exploratory Data Analysis</li>
-                                    <li>Web Scraping</li>
-                                    <li>Machine Learning</li>
-                                </details>
-                            </div>
-                        </div>
-                        <div class="project-bottom">
-                            <p class="project-description">
-                            My final project for the IBM Data Science Professional Certificate. It covers exploratory data analysis, web scraping, machine learning, and building an application.
-                            </p>
-                            <a href="https://github.com/glax56/Capstone_DataScience" class="github-link">GitHub Repo</a>
-                        </div>
-                    </div>
-
-                    <!-- Cubric (privately held) -->
-                    <div class="project-card" data-tag="FullStack">
-                        <div class="project-top">
-                            <div class="project-info">
-                                <h3 class="project-title">Cubric</h3>
-                                <details class="tag">
-                                    <li>Application</li>
-                                </details>
-                            </div>
-                        </div>
-                        <div class="project-bottom">
-                            <p class="project-description">
-                            Privately held. Cubric is an application I'm building to turn scattered ideas, complex information, and disconnected projects into organized, actionable outcomes.
-                            </p>
-                        </div>
-                    </div>
-                </section>
-            </header>
-
-            <!-- Footer -->
-            <footer id="footer">
-                <p class="copyright">
-                    Connect via:
-                    <a href="/assets/Resume | References//Winter Resume.pdf" class="links"> Resume</a>
-                    <span>|</span>
-                    <a href="/assets/Resume | References//References2.pdf" class="links"> References</a>
-                    <span>|</span>
-                    <a href="https://www.linkedin.com/in/garrisonwinter56/" class="links"> LinkedIn</a>
-                    <span>|</span>
-                    <a href="https://github.com/glax56" class="links"> GitHub</a>
-                    <span>|</span>
-                    <a href="mailto:garrisonwinter56@gmail.com" class="links"> Email</a>
-                </p>
-            </footer>
-
-    <script>
-        function filterSelection(tag, btnElem) {
-                var x, i;
-                x = document.getElementsByClassName("project-card");
-
-                // Lowercase the filter tag for case-insensitive comparison
-                var filterTag = tag.toLowerCase();
-
-                // Remove the "active" class from all buttons
-                var btns = document.getElementsByClassName("filter-button");
-                for (i = 0; i < btns.length; i++) {
-                    btns[i].className = btns[i].className.replace(" active", "");
-                }
-                // Add the "active" class to the clicked button if provided
-                if(btnElem) {
-                    btnElem.className += " active";
-                }
-
-                // Filter the projects
-                for (i = 0; i < x.length; i++) {
-                    var dataTags = x[i].getAttribute('data-tag').toLowerCase();
-                    var tagList = dataTags.split(" ");
-
-                    if (filterTag === 'all' || tagList.includes(filterTag)) {
-                        x[i].style.display = "block";
-                    } else {
-                        x[i].style.display = "none";
-                    }
-                }
-            }
-
-        // Use a single load event to run both functions
-        window.addEventListener("load", function() {
-            filterSelection('all');
-            document.body.classList.remove('is-preload');
-        });
-
-        window.ontouchmove = function() { return false; };
-        window.onorientationchange = function() { document.body.scrollTop = 0; };
-    </script>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <p>&copy; 2026 Garrison Winter</p>
+  <ul>
+    <li><a href="assets/Resume%20%7C%20References/Winter%20Resume.pdf">Resume</a></li>
+    <li><a href="assets/Resume%20%7C%20References/References2.pdf">References</a></li>
+    <li><a href="https://www.linkedin.com/in/garrison-winter-ba389613b/">LinkedIn</a></li>
+    <li><a href="https://github.com/glax56">GitHub</a></li>
+    <li><a href="mailto:garrisonwinter56@gmail.com">Email</a></li>
+  </ul>
+</div></footer>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip'), cards = document.querySelectorAll('.card');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      cards.forEach(function (card) {
+        var tags = card.getAttribute('data-tags').split(' ');
+        card.hidden = !(f === 'all' || tags.indexOf(f) !== -1);
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
