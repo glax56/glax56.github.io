@@ -79,7 +79,8 @@ h2 { margin: 0; font: 700 clamp(2rem, 4.4vw, 3.2rem)/1.05 var(--display); letter
 .tile { position: relative; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; background: var(--tile); }
 .tile canvas, .tile img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .tile img { object-fit: cover; filter: grayscale(1) contrast(1.08); mix-blend-mode: multiply; transition: filter .3s; }
-.work:hover .tile img { filter: none; mix-blend-mode: normal; }
+.work:hover .tile img, .work:focus-within .tile img { filter: none; mix-blend-mode: normal; }
+@media (hover: none) { .tile img { filter: none; mix-blend-mode: normal; } }
 .work h3 { margin: 0; font: 700 1.55rem/1.15 var(--display); letter-spacing: -.025em; }
 .meta { margin: .3rem 0 .75rem; font: 500 .92rem var(--display); color: var(--slate); }
 .work-main p:not(.meta) { margin: 0 0 1rem; max-width: 60ch; font-size: 1.05rem; color: #22384d; }
@@ -129,4 +130,3 @@ h2 { margin: 0; font: 700 clamp(2rem, 4.4vw, 3.2rem)/1.05 var(--display); letter
 }
 .contact { position: relative; }
 
-.tile img.art { filter: none; mix-blend-mode: normal; }
